@@ -91,10 +91,10 @@ SRM Institute of Science and Technology
 
 🏷️ Keywords
 
-## Deep Learning 
-## Reinforcement Learning 
-## CartPole 
-## PyTorch 
-## Gaming AI 
-## DQN 
-## Gymnasium
+`Deep Learning`
+`Reinforcement Learning`
+`CartPole`
+`PyTorch`
+`Gaming AI` 
+`DQN` 
+`Gymnasium`
